@@ -10,9 +10,11 @@
 <style>
 :root{--ink:#17211d;--muted:#758078;--sand:#f4efe5;--paper:#fffdf8;--line:#e7e0d4;--orange:#d66b3d;--green:#466b55;--mint:#e7efe8;--gold:#c69a4b;--shadow:0 12px 35px #1c2a2010}
 *{box-sizing:border-box}body{margin:0;background:var(--sand);color:var(--ink);font-family:"DM Sans",sans-serif}button,input{font:inherit}button{cursor:pointer}.shell{max-width:1220px;margin:auto;padding:0 24px}.top{background:#17211d;color:#fff;padding:18px 0}.topin{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.13em;font-size:13px}.brand span{color:#e9a16f}.tripmeta{font-size:12px;color:#c7d0c8}.hero{padding:42px 0 30px}.heroimg{min-height:320px;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(90deg,#111d1bdc,#111d1b20),url('https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=1800&q=85') center 48%/cover;color:#fff;display:flex;align-items:end;padding:38px;box-shadow:var(--shadow)}.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:800;color:#f1bd8c}.hero h1{font:800 clamp(42px,7vw,76px)/.98 "Playfair Display",serif;margin:12px 0}.hero p{margin:0;color:#e7e7dd}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chip{padding:8px 12px;border:1px solid #ffffff55;border-radius:30px;font-size:12px;background:#ffffff16;backdrop-filter:blur(8px)}.navwrap{position:sticky;top:0;z-index:500;background:#f4efe5ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{display:flex;gap:5px;overflow:auto;padding:10px 0}.nav button{white-space:nowrap;border:0;background:transparent;color:#5e6961;padding:10px 13px;border-radius:30px;font-weight:700;font-size:13px}.nav button.active,.nav button:hover{background:var(--ink);color:#fff}.main{padding:28px 0 70px}.section{display:none}.section.active{display:block}.head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:10px 0 20px}.kicker{color:var(--orange);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}.head h2{font:700 34px "Playfair Display",serif;margin:5px 0}.sub{color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.span4{grid-column:span 4}.span5{grid-column:span 5}.span6{grid-column:span 6}.span7{grid-column:span 7}.span8{grid-column:span 8}.span12{grid-column:span 12}.stat{font-size:30px;font-weight:800;margin:8px 0 2px}.small{font-size:12px;color:var(--muted)}.label{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:800}.pill{display:inline-flex;align-items:center;gap:6px;border-radius:30px;padding:6px 10px;font-size:11px;font-weight:800;background:#eee;color:#555}.pill.booked{background:#e2eee5;color:#2d6843}.pill.todo{background:#fff0d9;color:#94601f}.pill.idea{background:#e8edf5;color:#4e6485}.item{border-top:1px solid var(--line);padding:16px 0;display:flex;gap:14px}.item:first-child{border-top:0;padding-top:0}.datebox{width:54px;height:58px;flex:none;border-radius:12px;background:var(--mint);display:grid;place-content:center;text-align:center;color:var(--green);font-weight:800}.datebox b{font-size:21px;line-height:1}.datebox small{font-size:10px;text-transform:uppercase}.item h3{margin:0 0 5px;font-size:16px}.item p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}.item .pill{margin-top:8px}.btn{border:0;border-radius:30px;background:var(--ink);color:#fff;padding:10px 15px;font-size:12px;font-weight:800}.btn.ghost{background:#f1ede4;color:var(--ink);border:1px solid var(--line)}.btn.orange{background:var(--orange)}.hero-note{background:#f7e9dc;border:1px solid #efd6c2;border-radius:15px;padding:15px;font-size:13px;line-height:1.5}.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.toolbar input,.field{border:1px solid var(--line);background:#fffdf8;border-radius:12px;padding:11px 13px;color:var(--ink)}.toolbar input{flex:1;min-width:190px}.filter{border:1px solid var(--line);background:#fffdf8;border-radius:30px;padding:9px 13px;font-size:12px;font-weight:700;color:#5d675f}.filter.active{background:var(--green);color:white}.placegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.place{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:17px}.place h3{margin:10px 0 5px}.place p{font-size:13px;line-height:1.5;color:var(--muted)}.placefoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px}.mapbox{height:570px;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}#map{height:100%;width:100%}.budgetrow{display:grid;grid-template-columns:1fr 130px;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.budgetrow input{width:100%;min-width:0}.check{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}.check input{accent-color:var(--green);margin-top:3px}.muted{color:var(--muted)}.footer{text-align:center;padding:28px;color:var(--muted);font-size:11px}.notice{font-size:12px;color:var(--muted);line-height:1.5}.daytitle{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.daytitle h3{margin:0;font:700 22px "Playfair Display",serif}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.link{color:var(--green);font-weight:700;text-decoration:none}.link:hover{text-decoration:underline}
-.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px;text-align:center}.count div{background:var(--ink);color:#fff;border-radius:16px;padding:14px 4px}.count b{display:block;font:800 clamp(28px,6vw,46px)/1.1 "Playfair Display",serif;font-variant-numeric:tabular-nums}.count span{font-size:12px;color:#c7d0c8}.count p{grid-column:1/-1;margin:0;color:var(--muted);font-size:13px}.form{display:grid;gap:10px}.form .field{width:100%;min-width:0}.who{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}.line b{white-space:nowrap}.plus{color:var(--green)}.minus{color:var(--orange)}.names{display:grid;grid-template-columns:1fr 1fr;gap:8px}.names input{min-width:0;width:100%}
 @media(max-width:800px){.shell{padding:0 15px}.hero{padding:20px 0}.heroimg{min-height:300px;padding:24px}.grid{gap:11px}.span4,.span5,.span6,.span7,.span8{grid-column:span 12}.placegrid{grid-template-columns:1fr 1fr}.head h2{font-size:29px}.mapbox{height:480px}}
 @media(max-width:520px){.placegrid,.two{grid-template-columns:1fr}.topin{align-items:flex-start;flex-direction:column;gap:6px}.heroimg{min-height:275px}.hero h1{font-size:48px}.nav button{padding:9px 11px}.card{padding:16px}.budgetrow{grid-template-columns:1fr 105px}}
+.bform{display:grid;gap:14px;margin-top:12px}.bform .label{display:grid;gap:6px}.splitbox{display:grid;grid-template-columns:1fr 1fr;gap:8px}#peopleBox{display:grid;gap:10px}
+.brow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.brow:last-child{border-bottom:0}.brow>span:first-child{min-width:0}
+.pos{color:var(--green)}.neg{color:var(--orange)}#estRows{margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -23,7 +25,6 @@
 </nav></div>
 <main class="shell main">
 <section class="section active" id="home">
-<div class="count" id="countdown" role="timer"></div>
 <div class="head"><div><div class="kicker">Il viaggio</div><h2>Il vostro Cairo, in un posto solo.</h2><div class="sub">Programma condiviso · aggiornabile durante il viaggio</div></div><span class="pill todo">Prima versione</span></div>
 <div class="grid">
 <div class="card span4"><div class="label">Durata</div><div class="stat">7 giorni</div><div class="small">30 dicembre – 5 gennaio</div></div>
@@ -60,10 +61,20 @@
 <div class="card span6"><span class="pill todo">Da organizzare</span><h3>Ristoranti e bar</h3><p>La prima ricerca si concentrerà su Nazlet El-Semman e Giza per le serate vicine all'alloggio, poi Zamalek e centro Cairo per una sera in città.</p><p class="notice">Non inserisco nomi e prezzi non verificati: aggiungeremo una shortlist con schede e mappa.</p></div>
 <div class="card span12"><h3>Come selezioneremo i locali</h3><div class="two"><p>🍽️ <b>Ristoranti</b><br><span class="notice">Cucina egiziana, locale tipico, cena panoramica e opzioni più economiche.</span></p><p>🌇 <b>Rooftop</b><br><span class="notice">Vista piramidi, tramonto, aperitivo e atmosfera serale.</span></p><p>🎧 <b>Nightlife</b><br><span class="notice">DJ set, musica dal vivo, club e serate con evento dichiarato.</span></p><p>🚤 <b>Nilo</b><br><span class="notice">Felucca al tramonto o crociera serale con cena e intrattenimento.</span></p></div></div>
 </div></section>
-<section class="section" id="budget"><div class="head"><div><div class="kicker">Conti del gruppo</div><h2>Budget e spese</h2><div class="sub">Scrivete chi ha pagato e per chi: il resto lo calcola l'app.</div></div></div><div class="grid">
-<div class="card span6"><h3>Nuova spesa</h3><form class="form" id="expForm"><input class="field" id="expDesc" placeholder="Descrizione (es. cena)" aria-label="Descrizione" required><input class="field" id="expAmount" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="Importo totale in €" aria-label="Importo totale in euro" required><label class="small">Ha pagato <select class="field" id="expPayer"></select></label><div class="small">Divisa tra</div><div class="who" id="expWho"></div><button class="btn orange">Aggiungi spesa</button></form></div>
-<div class="card span6"><h3>Chi siete</h3><div class="names" id="names"></div><h3>Saldi</h3><div id="balances"></div><h3>Chi deve dare a chi</h3><div id="settle"></div><button class="btn ghost" id="copySum" style="margin-top:14px">Copia riepilogo</button></div>
-<div class="card span12"><h3>Spese registrate</h3><div id="expList"></div></div></div><div class="head"><div><h2>Preventivo</h2><div class="sub">Prezzi stimati a persona, modificabili. Non contano nei saldi.</div></div></div><div class="grid"><div class="card span7"><div id="budgetRows"></div><button class="btn ghost" id="addBudget">+ Aggiungi voce</button></div><div class="card span5"><div class="label">Totale a persona</div><div class="stat" id="totalPerson"></div><div class="label" style="margin-top:20px">Totale gruppo · 4 amici</div><div class="stat" id="totalGroup"></div><p class="notice">È una stima. Quando qualcuno paga davvero, aggiungetelo come spesa.</p></div></div></section>
+<section class="section" id="budget"><div class="head"><div><div class="kicker">Conti del gruppo</div><h2>Budget e spese</h2><div class="sub">Scrivete chi ha pagato e per chi: il resto lo calcola l'app. I dati sono condivisi tra tutti i telefoni.</div></div><span class="pill idea" id="syncStatus">…</span></div><div class="grid">
+<div class="card span7"><h3>Nuova spesa</h3>
+<div class="bform"><label class="label">Descrizione<input class="field" id="exDesc" placeholder="Es. Cena, taxi, biglietti…" maxlength="60"></label>
+<label class="label">Importo (€)<input class="field" id="exAmount" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00"></label>
+<label class="label">Ha pagato<select class="field" id="exPayer"><option value="0" data-pname="0"></option><option value="1" data-pname="1"></option><option value="2" data-pname="2"></option><option value="3" data-pname="3"></option></select></label>
+<div class="label">Divisa tra<div class="splitbox" id="splitBox"><label class="check"><input type="checkbox" value="0" checked><span data-pname="0"></span></label><label class="check"><input type="checkbox" value="1" checked><span data-pname="1"></span></label><label class="check"><input type="checkbox" value="2" checked><span data-pname="2"></span></label><label class="check"><input type="checkbox" value="3" checked><span data-pname="3"></span></label></div></div>
+<button class="btn" id="addExpense" style="background:var(--orange);color:#fff;border:0;border-radius:12px;padding:12px 18px;font-weight:700">Aggiungi spesa</button></div></div>
+<div class="card span5"><h3>Chi siete</h3><p class="notice" style="margin-top:0">Modificate i nomi: valgono per tutti.</p><div id="peopleBox"><input class="field" data-person="0" maxlength="20"><input class="field" data-person="1" maxlength="20"><input class="field" data-person="2" maxlength="20"><input class="field" data-person="3" maxlength="20"></div></div>
+<div class="card span6"><h3>Saldi</h3><div id="balances"></div></div>
+<div class="card span6"><h3>Chi deve dare a chi</h3><div id="settlements"></div><button class="btn ghost" id="copySummary" style="margin-top:12px">Copia riepilogo</button></div>
+<div class="card span12"><h3>Spese registrate</h3><div id="expenseList"></div></div>
+<div class="card span7"><h3>Preventivo</h3><p class="notice" style="margin-top:0">Prezzi stimati a persona, modificabili. Non contano nei saldi.</p><div id="estRows"></div><button class="btn ghost" id="addEst">+ Aggiungi voce</button></div>
+<div class="card span5"><div class="label">Totale a persona</div><div class="stat" id="totalPerson">€0</div><div class="label" style="margin-top:20px">Totale gruppo · 4 amici</div><div class="stat" id="totalGroup">€0</div><p class="notice">È una stima. Quando qualcuno paga davvero, aggiungetelo come spesa.</p></div>
+</div></section>
 <section class="section" id="checklist"><div class="head"><div><div class="kicker">Prima di partire</div><h2>Checklist</h2><div class="sub">Spuntate le attività completate: lo stato viene salvato sul dispositivo.</div></div></div><div class="grid"><div class="card span6"><h3>Documenti & viaggio</h3><div id="checksA"></div></div><div class="card span6"><h3>Organizzazione</h3><div id="checksB"></div></div></div></section>
 <section class="section" id="tips"><div class="head"><div><div class="kicker">Da tenere a mente</div><h2>Tips pratici</h2></div></div><div class="grid">
 <div class="card span6"><h3>🚕 Trasporti</h3><p>Per gli arrivi serali e per il volo di ritorno, chiedere prima un preventivo per un trasferimento privato adatto a 4 persone e ai bagagli. Confrontare il prezzo totale, non soltanto quello per passeggero.</p></div>
@@ -74,6 +85,8 @@
 </div></section>
 </main><footer class="footer">CAIRO TRAVEL APP · VERSIONE 1.0 · Creato per 4 amici · Informazioni e prezzi da verificare prima della prenotazione.</footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script>
 const tabs=document.querySelectorAll('#nav button');tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.getElementById(b.dataset.tab).classList.add('active');if(b.dataset.tab==='map'&&window.map) setTimeout(()=>map.invalidateSize(),100);window.scrollTo({top:0,behavior:'smooth'})}));
 const places=[
@@ -91,34 +104,91 @@ let favs=JSON.parse(localStorage.getItem('cairoFavs')||'[]');let activeFilter='a
 function renderPlaces(){let q=(document.getElementById('placeSearch').value||'').toLowerCase();document.getElementById('placegrid').innerHTML=places.filter(p=>(activeFilter==='all'||(activeFilter==='booked'?p.status==='booked':activeFilter==='idea'?p.status==='idea':p.cat==='practical'))&&(p.name+' '+p.desc).toLowerCase().includes(q)).map(p=>`<article class="place"><span class="pill ${p.status==='booked'?'booked':p.status==='todo'?'todo':'idea'}">${p.status==='booked'?'Prenotato':p.status==='todo'?'Da definire':'Da valutare'}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="placefoot"><a class="link" target="_blank" rel="noopener" href="${p.url}">Apri mappa ↗</a><button class="btn ghost" onclick="toggleFav('${p.name.replaceAll("'","\\'")}')">${favs.includes(p.name)?'♥ Salvato':'♡ Preferito'}</button></div></article>`).join('')}
 function toggleFav(n){favs=favs.includes(n)?favs.filter(x=>x!==n):[...favs,n];localStorage.setItem('cairoFavs',JSON.stringify(favs));renderPlaces()}
 document.getElementById('placeSearch').addEventListener('input',renderPlaces);document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeFilter=b.dataset.filter;renderPlaces()});renderPlaces();
-const initialBudget=[['Volo',300],['Hotel',90],['Attività nel deserto',100],['Museo',40],['Tour piramidi',0],['Transfer aeroporto A/R',0],['Felucca',0],['Capodanno',0],['Ristoranti & bar',0],['Trasporti interni',0],['Extra',0]];
-const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
-const keep=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-const eur=n=>n.toLocaleString('it-IT',{style:'currency',currency:'EUR'});
-let budget=load('cairoBudgetV2',initialBudget);
-function renderBudget(){document.getElementById('budgetRows').innerHTML=budget.map((r,i)=>`<div class="budgetrow"><input class="field" value="${esc(r[0])}" aria-label="Voce budget" onchange="budget[${i}][0]=this.value;saveBudget()"><input class="field" type="number" min="0" step="0.01" value="${r[1]}" aria-label="Euro a persona" onchange="budget[${i}][1]=Number(this.value)||0;saveBudget()"></div>`).join('');const t=budget.reduce((s,r)=>s+(Number(r[1])||0),0);document.getElementById('totalPerson').textContent=eur(t);document.getElementById('totalGroup').textContent=eur(t*4)}
-function saveBudget(){keep('cairoBudgetV2',budget);renderBudget()}document.getElementById('addBudget').onclick=()=>{budget.push(['Nuova voce',0]);saveBudget()};renderBudget();
-let names=load('cairoNames2',['Nico','Ste','Alle','Sanfe']),expenses=load('cairoExpenses',[]);
-const $=id=>document.getElementById(id);
-// calcoli in centesimi per non perdere arrotondamenti
-function balances(){const bal=names.map(()=>0);expenses.forEach(e=>{bal[e.payer]+=e.cents;const q=Math.floor(e.cents/e.who.length),rest=e.cents-q*e.who.length;e.who.forEach((p,i)=>bal[p]-=q+(i<rest?1:0))});return bal}
-function settlements(){const b=balances().map((v,i)=>({i,v})),out=[];for(;;){b.sort((x,y)=>x.v-y.v);const d=b[0],c=b[b.length-1],m=Math.min(-d.v,c.v);if(m<=0)return out;out.push([d.i,c.i,m]);d.v+=m;c.v-=m}}
-function renderPeople(){$('names').innerHTML=names.map((n,i)=>`<input class="field" value="${esc(n)}" aria-label="Nome amico ${i+1}" onchange="rename(${i},this.value)">`).join('');$('expPayer').innerHTML=names.map((n,i)=>`<option value="${i}">${esc(n)}</option>`).join('');$('expWho').innerHTML=names.map((n,i)=>`<label><input type="checkbox" value="${i}" checked> ${esc(n)}</label>`).join('')}
-function rename(i,v){names[i]=v.trim()||'Amico '+(i+1);keep('cairoNames2',names);renderPeople();renderExpenses()}
-function renderExpenses(){const empty=t=>`<p class="notice">${t}</p>`;
-$('balances').innerHTML=balances().map((v,i)=>`<div class="line"><span>${esc(names[i])}</span><b class="${v<0?'minus':'plus'}">${v>0?'+':''}${eur(v/100)}</b></div>`).join('');
-$('settle').innerHTML=settlements().map(([a,b,c])=>`<div class="line"><span>${esc(names[a])} dà a ${esc(names[b])}</span><b>${eur(c/100)}</b><button class="btn ghost" onclick="pay(${a},${b},${c})">Pagato</button></div>`).join('')||empty('Siete in pari.');
-$('expList').innerHTML=expenses.map((e,i)=>`<div class="line"><span><b>${esc(e.desc)}</b><br><span class="small">Ha pagato ${esc(names[e.payer])} · per ${e.who.map(p=>esc(names[p])).join(', ')}</span></span><b>${eur(e.cents/100)}</b><button class="btn ghost" aria-label="Elimina spesa" onclick="delExp(${i})">✕</button></div>`).join('')||empty('Nessuna spesa: aggiungete la prima qui sopra.')}
-function pay(a,b,c){expenses.push({desc:'Rimborso a '+names[b],cents:c,payer:a,who:[b]});keep('cairoExpenses',expenses);renderExpenses()}
-function delExp(i){expenses.splice(i,1);keep('cairoExpenses',expenses);renderExpenses()}
-$('expForm').onsubmit=ev=>{ev.preventDefault();const cents=Math.round(Number($('expAmount').value)*100),who=[...document.querySelectorAll('#expWho input:checked')].map(c=>Number(c.value));if(!who.length){$('expWho').insertAdjacentHTML('beforeend','<span class="minus">Scegli almeno una persona.</span>');return}if(cents<=0)return;expenses.push({desc:$('expDesc').value,cents,payer:Number($('expPayer').value),who});keep('cairoExpenses',expenses);ev.target.reset();renderPeople();renderExpenses()};
-$('copySum').onclick=async ev=>{const t='Spese Cairo\n'+(settlements().map(([a,b,c])=>`${names[a]} dà ${eur(c/100)} a ${names[b]}`).join('\n')||'Siamo in pari.');try{await navigator.clipboard.writeText(t);ev.target.textContent='Riepilogo copiato'}catch(e){ev.target.textContent='Copia non riuscita'}};
-renderPeople();renderExpenses();
-// arrivo a SPX: 30 dicembre 2026, 21:45 ora del Cairo (UTC+2)
-const target=new Date('2026-12-30T21:45:00+02:00');
-function tick(){const d=target-Date.now(),el=$('countdown');if(d<=0){el.innerHTML='<p>Il viaggio è iniziato: buon Cairo!</p>';return}const v=[[Math.floor(d/864e5),'giorni'],[Math.floor(d/36e5)%24,'ore'],[Math.floor(d/6e4)%60,'minuti'],[Math.floor(d/1e3)%60,'secondi']];el.innerHTML=v.map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')+"<p>all'arrivo al Cairo, 30 dicembre alle 21:45</p>"}
-tick();setInterval(tick,1000);
+/* ===== BUDGET CONDIVISO (Firebase Realtime Database) ===== */
+// 1) Incolla qui la config del tuo progetto Firebase (Impostazioni progetto → Le tue app → Web)
+const firebaseConfig={apiKey:"AIzaSyCX3zx9iBUijdx4l3M6MxHK3oXKvz5lxno",authDomain:"cairo-cb9cb.firebaseapp.com",databaseURL:"https://cairo-cb9cb-default-rtdb.europe-west1.firebasedatabase.app",projectId:"cairo-cb9cb",appId:"1:663185682383:web:fff045a72e43fa6b092cba"};
+// 2) Codice lungo e casuale: funziona da "password" del viaggio. Cambialo e non pubblicarlo.
+const TRIP_ID='cairo-950fb0fa0d81';
+const SHARED=typeof firebase!=='undefined'&&/^https:\/\//.test(firebaseConfig.databaseURL);
+const SEED=['Tour piramidi','Tour Deserto Bianco','Transfer aeroporto A/R','Museo','Felucca','Capodanno','Ristoranti & bar','Trasporti interni','Extra'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=c=>(c/100).toLocaleString('it-IT',{style:'currency',currency:'EUR'});
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const LS='cairoBudget2';
+let B={people:['Io','Amico 2','Amico 3','Amico 4'],expenses:{},estimate:{}};
+let root=null;
+function setStatus(k){const e=document.getElementById('syncStatus');if(!e)return;const m={ok:['booked','● Sincronizzato'],off:['todo','○ Offline: si sincronizza al ritorno della rete'],local:['idea','Solo su questo dispositivo'],error:['todo','⚠ Errore di salvataggio']}[k];e.className='pill '+m[0];e.textContent=m[1]}
+function dbSet(path,val){
+  if(SHARED){const r=root.child(path.join('/'));(val===null?r.remove():r.set(val)).catch(()=>setStatus('error'))}
+  else{let o=B;for(let i=0;i<path.length-1;i++){if(!o[path[i]])o[path[i]]={};o=o[path[i]]}const k=path[path.length-1];if(val===null)delete o[k];else o[k]=val;try{localStorage.setItem(LS,JSON.stringify(B))}catch(e){}renderBudget()}
+}
+function calc(){
+  const ex=Object.entries(B.expenses).map(([id,e])=>({id,...e})).sort((a,b)=>(a.t||0)-(b.t||0));
+  const paid=[0,0,0,0],owed=[0,0,0,0];
+  ex.forEach(e=>{const sp=Object.values(e.split||{}).map(Number).filter(i=>i>=0&&i<4);if(!sp.length||!(e.amount>0))return;
+    paid[e.payer]+=e.amount;const base=Math.floor(e.amount/sp.length);let rem=e.amount-base*sp.length;
+    sp.forEach(i=>{owed[i]+=base+(rem>0?1:0);if(rem>0)rem--})});
+  return{ex,paid,owed,net:paid.map((p,i)=>p-owed[i])}
+}
+function settle(net){
+  const c=[],d=[];net.forEach((v,i)=>{if(v>0)c.push([i,v]);else if(v<0)d.push([i,-v])});
+  c.sort((a,b)=>b[1]-a[1]);d.sort((a,b)=>b[1]-a[1]);const out=[];let i=0,j=0;
+  while(i<c.length&&j<d.length){const m=Math.min(c[i][1],d[j][1]);out.push({from:d[j][0],to:c[i][0],amt:m});c[i][1]-=m;d[j][1]-=m;if(!c[i][1])i++;if(!d[j][1])j++}
+  return out
+}
+function renderBudget(){
+  const P=B.people;
+  document.querySelectorAll('[data-pname]').forEach(e=>e.textContent=P[+e.dataset.pname]);
+  document.querySelectorAll('#peopleBox input').forEach(e=>{if(document.activeElement!==e)e.value=P[+e.dataset.person]});
+  const{ex,paid,owed,net}=calc();
+  document.getElementById('balances').innerHTML=P.map((n,i)=>`<div class="brow"><b>${esc(n)}</b><span class="small">pagato ${eur(paid[i])} · quota ${eur(owed[i])}</span><b class="${net[i]>0?'pos':net[i]<0?'neg':''}">${net[i]>0?'+':''}${eur(net[i])}</b></div>`).join('');
+  const st=settle(net);
+  document.getElementById('settlements').innerHTML=st.length?st.map(s=>`<div class="brow"><span><b>${esc(P[s.from])}</b> → <b>${esc(P[s.to])}</b></span><b>${eur(s.amt)}</b></div>`).join(''):'<p class="notice" style="margin:0">Tutto pari: nessuno deve nulla.</p>';
+  document.getElementById('expenseList').innerHTML=ex.length?ex.slice().reverse().map(e=>{const sp=Object.values(e.split||{}).map(Number);const who=sp.length===4?'tutti':sp.map(i=>esc(P[i])).join(', ');const dt=e.t?new Date(e.t).toLocaleDateString('it-IT',{day:'2-digit',month:'short'}):'';
+    return`<div class="brow"><span><b>${esc(e.desc)}</b><br><span class="small">${dt} · ha pagato ${esc(P[e.payer])} · divisa tra ${who}</span></span><span style="display:flex;gap:10px;align-items:center"><b>${eur(e.amount)}</b><button class="btn ghost" data-delex="${esc(e.id)}" aria-label="Elimina spesa">✕</button></span></div>`}).join(''):'<p class="notice" style="margin:0">Nessuna spesa registrata.</p>';
+  const er=document.getElementById('estRows');
+  const items=Object.entries(B.estimate).map(([id,e])=>({id,...e})).sort((a,b)=>(a.t||0)-(b.t||0));
+  if(!er.contains(document.activeElement)){er.innerHTML=items.map(r=>`<div class="budgetrow"><input class="field" data-est="${esc(r.id)}" data-f="name" value="${esc(r.name)}" aria-label="Voce preventivo"><input class="field" data-est="${esc(r.id)}" data-f="amount" type="number" min="0" step="0.01" value="${Number(r.amount)||0}" aria-label="Importo a persona in euro"></div>`).join('')}
+  const t=items.reduce((s,r)=>s+(Number(r.amount)||0),0);
+  document.getElementById('totalPerson').textContent=t.toLocaleString('it-IT',{style:'currency',currency:'EUR'});
+  document.getElementById('totalGroup').textContent=(t*4).toLocaleString('it-IT',{style:'currency',currency:'EUR'});
+}
+function addExpense(){
+  const desc=document.getElementById('exDesc').value.trim();
+  const amount=Math.round(parseFloat(String(document.getElementById('exAmount').value).replace(',','.'))*100);
+  const payer=+document.getElementById('exPayer').value;
+  const split=[...document.querySelectorAll('#splitBox input:checked')].map(x=>+x.value);
+  if(!desc||!(amount>0)){alert('Inserisci descrizione e importo.');return}
+  if(!split.length){alert('Seleziona almeno una persona tra cui dividere.');return}
+  dbSet(['expenses',uid()],{desc,amount,payer,split,t:Date.now()});
+  document.getElementById('exDesc').value='';document.getElementById('exAmount').value='';
+}
+function summaryText(){
+  const{paid,owed,net}=calc();const P=B.people;
+  let s='Conti Cairo\n'+P.map((n,i)=>`${n}: ${net[i]>=0?'+':''}${eur(net[i])}`).join('\n')+'\n\n';
+  const st=settle(net);s+=st.length?st.map(x=>`${P[x.from]} → ${P[x.to]}: ${eur(x.amt)}`).join('\n'):'Tutto pari.';
+  return s
+}
+document.getElementById('addExpense').onclick=addExpense;
+document.getElementById('exAmount').addEventListener('keydown',e=>{if(e.key==='Enter')addExpense()});
+document.getElementById('expenseList').addEventListener('click',e=>{const b=e.target.closest('[data-delex]');if(b&&confirm('Eliminare questa spesa?'))dbSet(['expenses',b.dataset.delex],null)});
+document.getElementById('peopleBox').addEventListener('change',e=>{const i=+e.target.dataset.person;const v=e.target.value.trim()||('Amico '+(i+1));const arr=B.people.slice();arr[i]=v;if(SHARED){B.people=arr;root.child('people').set(arr).catch(()=>setStatus('error'));renderBudget()}else{B.people=arr;try{localStorage.setItem(LS,JSON.stringify(B))}catch(x){}renderBudget()}});
+document.getElementById('estRows').addEventListener('change',e=>{const id=e.target.dataset.est;if(!id)return;const f=e.target.dataset.f;const cur=B.estimate[id]||{t:Date.now()};dbSet(['estimate',id],{...cur,[f]:f==='amount'?(Number(e.target.value)||0):e.target.value})});
+document.getElementById('addEst').onclick=()=>dbSet(['estimate',uid()],{name:'Nuova voce',amount:0,t:Date.now()});
+document.getElementById('copySummary').onclick=async()=>{const t=summaryText(),b=document.getElementById('copySummary');try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Copiato ✓';setTimeout(()=>b.textContent='Copia riepilogo',1800)};
+if(SHARED){
+  firebase.initializeApp(firebaseConfig);const db=firebase.database();root=db.ref('trips/'+TRIP_ID);
+  root.child('people').on('value',s=>{const v=s.val();if(v)B.people=[0,1,2,3].map(i=>(v[i]||B.people[i]));renderBudget()});
+  root.child('expenses').on('value',s=>{B.expenses=s.val()||{};renderBudget()});
+  root.child('estimate').on('value',s=>{B.estimate=s.val()||{};renderBudget()});
+  root.child('meta/seeded').once('value').then(s=>{if(!s.exists()){const u={'meta/seeded':true};SEED.forEach((n,i)=>u['estimate/seed'+i]={name:n,amount:0,t:i});root.update(u)}});
+  db.ref('.info/connected').on('value',s=>setStatus(s.val()?'ok':'off'));
+}else{
+  try{const l=JSON.parse(localStorage.getItem(LS)||'null');if(l)B=Object.assign(B,l)}catch(e){}
+  if(!Object.keys(B.estimate).length)SEED.forEach((n,i)=>B.estimate['seed'+i]={name:n,amount:0,t:i});
+  setStatus('local');
+}
+renderBudget();
 const checklist=[['Passaporti e documenti di viaggio','Visto / autorizzazione d’ingresso verificati','Biglietti aerei e carte d’imbarco salvati offline','Voucher GetYourGuide del 31 dicembre','Voucher tour Deserto Bianco e dettagli operatore'],['Transfer SPX → hotel confermato','Transfer hotel → SPX confermato','Evento di Capodanno prenotato','Museo: nome, orari e biglietti verificati','Felucca prenotata o punto d’imbarco concordato','Contanti EGP / carte / connessione dati']];
 function buildChecks(){['checksA','checksB'].forEach((id,j)=>{let saved=JSON.parse(localStorage.getItem('cairoChecks')||'{}');document.getElementById(id).innerHTML=checklist[j].map((s,i)=>{let key=j+'-'+i;return `<label class="check"><input type="checkbox" data-key="${key}" ${saved[key]?'checked':''}><span>${s}</span></label>`}).join('')});document.querySelectorAll('#checksA input,#checksB input').forEach(c=>c.onchange=()=>{let s=JSON.parse(localStorage.getItem('cairoChecks')||'{}');s[c.dataset.key]=c.checked;localStorage.setItem('cairoChecks',JSON.stringify(s))})}buildChecks();
 let map;const markers=[{name:'Locanda Pyramids View · alloggio',lat:29.9759,lon:31.1407,type:'stay',desc:'9 Abu El Houl Tourist Street, Nazlet El-Semman'},{name:'Sphinx International Airport (SPX)',lat:30.1099,lon:30.9367,type:'airport',desc:'Aeroporto di arrivo e partenza'},{name:'Piramidi di Giza',lat:29.9792,lon:31.1342,type:'sight',desc:'Tour del 31 dicembre'},{name:'Grand Egyptian Museum',lat:29.9934,lon:31.1190,type:'sight',desc:'Museo previsto il 1° gennaio: verificare orari festivi'},{name:'Khan el-Khalili',lat:30.0478,lon:31.2622,type:'sight',desc:'Proposta per il 4 gennaio'},{name:'Cittadella di Saladino',lat:30.0297,lon:31.2617,type:'sight',desc:'Proposta per il 4 gennaio'},{name:'Felucca · area Corniche',lat:30.0444,lon:31.2248,type:'food',desc:'Punto indicativo: imbarco da concordare'}];
